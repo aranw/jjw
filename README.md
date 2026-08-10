@@ -1,3 +1,5 @@
+
+
 # jjw - jj workspace manager
 
 A CLI for managing [jj](https://github.com/jj-vcs/jj) workspaces with lifecycle hooks. Create isolated, fully testable environments for running multiple LLM coding agents in parallel.
@@ -83,7 +85,7 @@ You then work in the workspace, push the bookmark with `jj git push`, and open a
 | `jjw cleanup` | Remove clean workspaces with merged bookmarks |
 | `jjw init <shell>` | Generate shell integration |
 | `jjw config init` | Create a default `.jjw.yaml` file |
-| `jjw config get <key>` | Print a configuration value |
+| `jjw config get <key>` | Print a configuration value (`workspace_dir`, `bookmark_pattern`, `default_branch`, `repo_dir`, `track_remote`) |
 | `jjw root` | Print main repository path |
 | `jjw version` | Print version |
 
